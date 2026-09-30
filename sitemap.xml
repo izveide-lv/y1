@@ -1,9 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://y1.lv/</loc>
-    <lastmod>2026-08-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/en/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/ratinkresla-transports/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/ratinkresla-transports/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/wheelchair-transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/ratinkresla-transports/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/en/wheelchair-transport/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/ratinkresla-transports/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/wheelchair-transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/ratinkresla-transports/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/transports-uz-dializi/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/transports-uz-dializi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/dialysis-transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/transports-uz-dializi/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/en/dialysis-transport/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/transports-uz-dializi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/dialysis-transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/transports-uz-dializi/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/nesana-pa-kapnem/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/nesana-pa-kapnem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/stair-carrying/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/nesana-pa-kapnem/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/en/stair-carrying/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/nesana-pa-kapnem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/stair-carrying/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/nesana-pa-kapnem/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/lidostas-transfers/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/lidostas-transfers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/lidostas-transfers/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/en/airport-transfer/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/lidostas-transfers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/lidostas-transfers/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/transports-pec-traumas/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/transports-pec-traumas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/transport-after-injury/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/transports-pec-traumas/"/>
+  </url>
+  <url>
+    <loc>https://y1.lv/en/transport-after-injury/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://y1.lv/transports-pec-traumas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://y1.lv/en/transport-after-injury/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://y1.lv/transports-pec-traumas/"/>
   </url>
 </urlset>
