@@ -551,9 +551,7 @@ button {
 }
 
 .hero-floating-badge {
-  position: absolute;
-  bottom: -40px;
-  left: 0;
+  margin-top: 16px;
   background: rgba(15, 23, 42, 0.9);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
